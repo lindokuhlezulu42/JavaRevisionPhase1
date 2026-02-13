@@ -10,7 +10,7 @@ public class JavaRevisionPhase1
     int mark1=40, mark2=90, mark3=50;
    
     int sum = mark1 + mark2 + mark3;
-    double average = sum/3;
+    double average = sum/3.0;
      
     System.out.println("My name is "+ name);
     System.out.println("The average is "+ average);
